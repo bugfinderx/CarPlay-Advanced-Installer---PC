@@ -1,4 +1,4 @@
-CarPlay Advanced Installer for Windows - version 1.3.4 (build 10)
+CarPlay Advanced Installer for Windows
 ======================================================
 A Windows version of the Android "CarPlay Advanced Installer" app. It installs
 st1ng's nbtevo-carplay-advanced onto a BMW / MINI NBT Evo head unit over a wired
