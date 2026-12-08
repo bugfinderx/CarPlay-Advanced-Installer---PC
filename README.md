@@ -1,7 +1,7 @@
 CarPlay Advanced Installer for Windows
 ======================================================
 A Windows version of the Android "CarPlay Advanced Installer" app. It installs
-st1ng's nbtevo-carplay-advanced onto a BMW / MINI NBT Evo head unit over a wired
+st1ng's, Ghackts/bugfinderx nbtevo-carplay-advanced onto a BMW / MINI NBT Evo head unit over a wired
 ENET connection from your laptop: it unlocks SSH, backs up, downloads a release,
 and installs. Developed by @Ghackt.
 
